@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sv-cyan: #00f0ff;
+    --sv-magenta: #ff007f;
+    --sv-crimson: #ff2a55;
+    --sv-dark: #05060d;
+  }
+
+  html {
+    background-color: #05060d;
+    color: #f1f5f9;
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Syne', 'Space Grotesk', sans-serif;
+}
+
+.font-comic {
+  font-family: 'Bangers', 'Syne', cursive;
+  letter-spacing: 0.05em;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Spider-Verse Ben-Day Halftone Pattern */
+.halftone-overlay {
+  background-image: radial-gradient(rgba(0, 240, 255, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(255, 0, 127, 0.1) 1px, transparent 1px);
+  background-size: 16px 16px;
+  background-position: 0 0, 8px 8px;
+}
+
+.halftone-card {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+/* Spider-Verse RGB Chromatic Glitch Text */
+.sv-glitch {
+  position: relative;
+  display: inline-block;
+}
+
+.sv-glitch::before,
+.sv-glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.sv-glitch::before {
+  color: #00f0ff;
+  transform: translate(-2px, 0);
+  mix-blend-mode: screen;
+  animation: svGlitchLeft 4.5s infinite linear alternate-reverse;
+}
+
+.sv-glitch::after {
+  color: #ff007f;
+  transform: translate(2px, 0);
+  mix-blend-mode: screen;
+  animation: svGlitchRight 3.8s infinite linear alternate-reverse;
+}
+
+@keyframes svGlitchLeft {
+  0%, 84%, 100% {
+    clip-path: inset(0 0 0 0);
+    transform: translate(-1.5px, 0);
+  }
+  85% {
+    clip-path: inset(12% 0 68% 0);
+    transform: translate(-6px, -1px);
+  }
+  87% {
+    clip-path: inset(58% 0 18% 0);
+    transform: translate(4px, 1px);
+  }
+  89% {
+    clip-path: inset(30% 0 42% 0);
+    transform: translate(-4px, 0);
+  }
+}
+
+@keyframes svGlitchRight {
+  0%, 88%, 100% {
+    clip-path: inset(0 0 0 0);
+    transform: translate(1.5px, 0);
+  }
+  90% {
+    clip-path: inset(62% 0 14% 0);
+    transform: translate(6px, 1px);
+  }
+  92% {
+    clip-path: inset(18% 0 58% 0);
+    transform: translate(-5px, -1px);
+  }
+  94% {
+    clip-path: inset(40% 0 36% 0);
+    transform: translate(3px, 0);
+  }
+}
+
+/* Small RGB Glitch on Hover for Certificates */
+.cert-card-glitch {
+  position: relative;
+}
+
+.cert-card-glitch:hover .cert-glitch-layer-cyan {
+  opacity: 0.55;
+  animation: certJitterCyan 0.36s steps(2, end) infinite;
+}
+
+.cert-card-glitch:hover .cert-glitch-layer-magenta {
+  opacity: 0.55;
+  animation: certJitterMagenta 0.36s steps(2, end) infinite;
+}
+
+@keyframes certJitterCyan {
+  0% { transform: translate(-3px, -1px); clip-path: inset(10% 0 55% 0); }
+  50% { transform: translate(2px, 1px); clip-path: inset(45% 0 15% 0); }
+  100% { transform: translate(-2px, 0); clip-path: inset(25% 0 35% 0); }
+}
+
+@keyframes certJitterMagenta {
+  0% { transform: translate(3px, 1px); clip-path: inset(50% 0 12% 0); }
+  50% { transform: translate(-2px, -1px); clip-path: inset(15% 0 52% 0); }
+  100% { transform: translate(2px, 0); clip-path: inset(35% 0 25% 0); }
+}
+
+/* Spider-Verse Comic Panel Shadow */
+.comic-panel-cyan {
+  box-shadow: 0 0 0 1px rgba(0, 240, 255, 0.32), 6px 6px 0 rgba(0, 240, 255, 0.22),
+    -4px -4px 24px rgba(255, 0, 127, 0.12);
+}
+
+.comic-panel-magenta {
+  box-shadow: 0 0 0 1px rgba(255, 0, 127, 0.35), 6px 6px 0 rgba(255, 0, 127, 0.22),
+    -4px -4px 24px rgba(0, 240, 255, 0.12);
+}
+
+.comic-panel-crimson {
+  box-shadow: 0 0 0 1px rgba(255, 42, 85, 0.38), 6px 6px 0 rgba(255, 42, 85, 0.24),
+    -4px -4px 24px rgba(0, 240, 255, 0.12);
+}
+
+/* Subtle scanline shimmer */
+.scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(0, 240, 255, 0.025) 4px
+  );
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05060d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00f0ff, #ff007f);
+  border-radius: 9999px;
+}

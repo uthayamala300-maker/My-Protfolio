@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Selvartnam Shakeeban - Resume</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm 13mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.3pt;
+    line-height: 1.33;
+    color: #111;
+    margin: 0;
+  }
+  h1 { font-size: 17pt; letter-spacing: 0.8px; margin: 0 0 0.7mm 0; text-transform: uppercase; }
+  .contact { font-size: 8.7pt; color: #222; margin: 0 0 1mm 0; }
+  .contact2 { font-size: 8.7pt; color: #222; margin: 0 0 2mm 0; }
+  h2 {
+    font-size: 9.4pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 2.6mm 0 1.1mm 0;
+    padding-bottom: 0.6mm;
+    border-bottom: 0.6pt solid #555;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 0.8mm 0; }
+  .role { margin: 0 0 1.4mm 0; page-break-inside: avoid; }
+  .line1 { margin: 0; }
+  .org { font-style: italic; }
+  .meta { font-size: 8.3pt; color: #333; }
+  ul { margin: 0.3mm 0 0.4mm 0; padding-left: 4mm; }
+  li { margin: 0 0 0.25mm 0; }
+  .skills p { margin: 0 0 0.55mm 0; }
+  .cert { margin: 0 0 0.55mm 0; padding-left: 3.6mm; text-indent: -3.6mm; }
+  .break { page-break-before: always; }
+</style>
+</head>
+<body>
+
+<h1>Selvartnam Shakeeban</h1>
+<p class="contact">Trincomalee, Eastern Province, Sri Lanka</p>
+<p class="contact2">shakeebanmyna@gmail.com &nbsp;|&nbsp; +94 77 861 2050 &nbsp;|&nbsp; linkedin.com/in/selvartnam-shakeeban-643935369</p>
+
+<h2>Objective</h2>
+<p>BICT (Hons) undergraduate at the University of Vavuniya with a strong interest in technology and continuous learning. Building practical skills in software development, cybersecurity, cloud computing, and AI through hackathons, CTF competitions, and hands-on projects, aiming for a career path toward DevSecOps / Cloud Security Engineering.</p>
+
+<h2>Education</h2>
+<div class="role">
+  <p class="line1"><b>University of Vavuniya</b> &mdash; BICT (Hons), Technological Studies <span class="meta">&nbsp;|&nbsp; Apr 2025 &ndash; 2029</span></p>
+  <p class="meta">Relevant areas: Java, Data Structures and Algorithms (DSA)</p>
+</div>
+<div class="role">
+  <p class="line1"><b>T/Vipulananda College</b> &mdash; Engineering Technology</p>
+</div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Cybersecurity:</b> Ethical Hacking, Penetration Testing, Web Application Security, Network Security, Threat Detection, Digital Forensics, Security Testing, Cryptography, CTF</p>
+  <p><b>Security Tools:</b> Wireshark, Burp Suite, Metasploit, Kali Linux, Binwalk, ExifTool, OutGuess</p>
+  <p><b>Programming &amp; Web:</b> Python, Java, C++, C, React.js, Node.js, Express.js, FastAPI, HTML/CSS, REST APIs</p>
+  <p><b>Data, AI &amp; Platforms:</b> SQLite, Google Gemini API, Ollama (Qwen 2.5B), Linux, Git, GitHub, Raspberry Pi Pico W</p>
+</div>
+
+<h2>Projects</h2>
+<div class="role">
+  <p class="line1"><b>Network Traffic Triage Tool</b> <span class="meta">| React.js, Node.js, Express.js, Wireshark</span></p>
+  <ul>
+    <li>Analyzes Wireshark CSV exports and generates plain-English traffic reports using seven explainable detection rules, with investigation guidance and transparent scoring instead of misleading maliciousness percentages.</li>
+    <li>Processes all data locally, with no cloud services or external APIs.</li>
+    <li>Tested by capturing traffic from a 100-ping sweep against a home router to validate detection logic.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Tamil Voice-First AI POS System</b> <span class="meta">| React.js, FastAPI, SQLite, Gemini API, Ollama</span></p>
+  <p class="meta">Team Kryptonians_404 &mdash; AccroNex Hackathon, 2nd Runner-Up</p>
+  <ul>
+    <li>Built a Tamil voice-driven point-of-sale system for small shop owners to manage sales, inventory, billing, and expenses by voice.</li>
+    <li>Switched from the Gemini API to a locally-hosted Qwen 2.5B model (via Ollama) mid-competition to resolve latency issues under time pressure.</li>
+    <li>Restricted all database writes to the FastAPI backend, with no direct LLM access to SQLite, for data integrity and security.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Hospital Counter Token Management System</b> <span class="meta">| Java, OOP, Git</span></p>
+  <ul>
+    <li>Modular system automating patient queuing, token generation, and service flow across medical departments.</li>
+    <li>Built on encapsulation, low coupling, and Java Collections (HashMap, Queue).</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Digital Oil Lamp IoT System</b> <span class="meta">| Raspberry Pi Pico W, REST API, Web Technologies</span></p>
+  <ul>
+    <li>Programmed a Pico W as a Wi-Fi REST API server linking a mobile web interface to physical bulbs in real time.</li>
+    <li>Demonstrated live at the Incubation Centre Opening Ceremony, attended by representatives from the Ministry of Industries and Ministry of Science and Technology.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>GovTrack</b> <span class="meta">| Blockchain &mdash; PovertyHack 2025, First Place</span></p>
+  <ul>
+    <li>Blockchain-based solution for improving tax transparency and supporting poverty reduction in Sri Lanka, built in a 24-hour inter-university hackathon organized by SLAAS at the Open University of Sri Lanka.</li>
+  </ul>
+</div>
+
+<h2 class="break">Leadership &amp; Competition Experience</h2>
+<div class="role">
+  <p class="line1"><b>Team Leader, Cyber Tron</b> <span class="org">&mdash; Hydra CTF 2026, 1st Place (1,459 points)</span></p>
+  <ul>
+    <li>Led a four-member team to victory in an inter-faculty CTF at the University of Vavuniya, solving challenges across web exploitation, digital forensics, cryptography, reverse engineering, networking, and OSINT, including a comeback after the live scoreboard was hidden in the final 30 minutes.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Leader</b> <span class="org">&mdash; TryHackMe &ldquo;It&rsquo;s Downtime!&rdquo; (team of 5)</span></p>
+  <ul>
+    <li>Earned 3 tickets by solving SOC challenges; practiced alert triage, threat hunting, digital forensics, and incident response.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Member</b> <span class="org">&mdash; The_Odyssey, Hack The Box Cyber Apocalypse CTF 2026</span></p>
+  <ul>
+    <li>Solved 21 of 136 challenges, earning 12,975 points; team ranked 975th of 6,744 teams globally.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Member</b> <span class="org">&mdash; OutOfBounds, ANIMUS 1.0 CTF (CSSC, University of Ruhuna)</span></p>
+  <ul>
+    <li>Completed the first online round of a multi-stage CTF competition.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Member</b> <span class="org">&mdash; Team DOT, CodeFeast 2025 CTF</span></p>
+  <ul>
+    <li>Represented University of Vavuniya at the physical finals held at SLIIT, Malabe, after placing among the top teams in the qualifying round.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Member</b> <span class="org">&mdash; OutOfBounds, MoraXtreme 10.0</span></p>
+  <ul>
+    <li>Competed in an algorithmic coding competition organized by the IEEE Student Branch, University of Moratuwa.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Member</b> <span class="org">&mdash; Kryptonians_404, AccroNex Hackathon, 2nd Runner-Up</span></p>
+  <ul>
+    <li>See Tamil Voice-First AI POS System above.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Team Member</b> <span class="org">&mdash; University of Vavuniya, PovertyHack 2025, First Place</span></p>
+  <ul>
+    <li>See GovTrack above.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>Cybersecurity Workshop Facilitator</b> <span class="org">&mdash; Mozilla Campus Club, University of Vavuniya (2026)</span></p>
+  <ul>
+    <li>Delivered a workshop for the 2026 undergraduate intake covering the eight core cybersecurity domains, networking and Linux fundamentals, hands-on labs, and platforms such as TryHackMe, Hack The Box, and picoCTF.</li>
+  </ul>
+</div>
+<div class="role">
+  <p class="line1"><b>1st Place, Weekly League (Silver League)</b> <span class="org">&mdash; TryHackMe</span></p>
+  <ul>
+    <li>Achieved top ranking in the Silver League in the first week of starting on the platform.</li>
+  </ul>
+</div>
+
+<h2>Certifications</h2>
+<p class="cert">&bull; <b>Hydra CTF 2026 &ndash; 6-Hour Cyber Battle, Certificate of Participation</b> &mdash; Mozilla Campus Club, University of Vavuniya (May 2026)</p>
+<p class="cert">&bull; <b>PovertyHack 2025, Competitor</b> &mdash; Sri Lanka Association for the Advancement of Science (SLAAS) (Oct 2025)</p>
+<p class="cert">&bull; <b>TryHackMe &ldquo;It&rsquo;s Downtime!&rdquo;</b> &mdash; Certificate of Participation</p>
+<p class="cert">&bull; <b>AWS Student Builder Group, Inaugural Launch Event</b> &mdash; University of Vavuniya (May 2026)</p>
+<p class="cert">&bull; <b>Hacker Holidays &ndash; Byte Lotus</b> &mdash; TryHackMe, Certificate of Participation</p>
+<p class="cert">&bull; <b>Algo Ace 2.0 &ndash; Session 03: Think Like a Competitive Programmer</b> &mdash; IEEE Student Branch, University of Sri Jayewardenepura</p>
+<p class="cert">&bull; <b>From AI Chatbots to AI Agents</b> &mdash; academy.dair.ai, Certificate of Completion</p>
+<p class="cert">&bull; <b>eLibraryUSA Online Training</b> &mdash; U.S. Department of State, Bureau of Educational and Cultural Affairs (May 2026)</p>
+<p class="cert">&bull; <b>Web Developer Course (Merit Pass)</b> &mdash; Foundation of Goodness (Sep 2024)</p>
+<p class="cert">&bull; <b>Workshop on Web Application Development</b> &mdash; Ministry of Education (Aug 2023)</p>
+
+<h2>Languages</h2>
+<p>Tamil (native), English (professional working proficiency)</p>
+
+</body>
+</html>
